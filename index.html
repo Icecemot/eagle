@@ -3,11 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>EAGLETRADEAVL V8.7 – EA Multi-Symbol M1 Auto Trading</title>
-    <meta name="description" content="EA multi-symbol M1 scalping otomatis untuk XAUUSD, BTC, dan major forex pair dengan 9 layer filter: Price Action, EMA, MACD, RSI, Choppiness Index, SR, News Filter, Market Hours Guard, Session Filter. Auto Risk Tier + Manual GMT Fallback + EMA Basket Grid (Pair Selector) + Stochastic Filter + Debug Log." />
+    <title>EAGLETRADEAVL V8.9 – EA Multi-Symbol M1 Auto Trading</title>
+    <meta name="description" content="EA multi-symbol M1 scalping otomatis untuk XAUUSD, BTC, dan major forex pair dengan 9 layer filter: Price Action, EMA, MACD, RSI, Choppiness Index, SR, News Filter, Market Hours Guard, Session Filter. Auto Risk Tier + Manual GMT Fallback + EMA Basket Grid (Pair Selector) + SND Entry M15 + Stochastic Filter + Grid Trailing SL + Debug Log." />
     <meta name="robots" content="index, follow" />
-    <meta property="og:title" content="EAGLETRADEAVL V8.7 – EA Multi-Symbol M1" />
-    <meta property="og:description" content="Bot trading multi-symbol untuk Gold, BTC, dan major forex pair dengan 9 layer filter, Auto Risk Tier, News Protection, EMA Basket Grid (Pair Selector) + Stochastic Filter, Manual GMT Offset Fallback, dan Debug Log." />
+    <meta property="og:title" content="EAGLETRADEAVL V8.9 – EA Multi-Symbol M1" />
+    <meta property="og:description" content="Bot trading multi-symbol untuk Gold, BTC, dan major forex pair dengan 9 layer filter, Auto Risk Tier, News Protection, EMA Basket Grid (Pair Selector) + SND Entry M15 + Stochastic Filter + Grid Trailing SL, Manual GMT Offset Fallback, dan Debug Log." />
     <meta property="og:type" content="website" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -246,7 +246,7 @@
       .btn-order { display: flex; align-items: center; justify-content: center; gap: 0.8rem; width: 100%; padding: 1rem; border-radius: 99px; font-weight: 700; font-size: 1.1rem; background: linear-gradient(135deg, #22c55e, #16a34a); color: white; text-decoration: none; transition: all 0.3s; box-shadow: 0 4px 30px rgba(34, 197, 94, 0.3); margin-top: 2rem; }
       .btn-order:hover { transform: translateY(-2px); box-shadow: 0 8px 40px rgba(34, 197, 94, 0.5); }
 
-      .pricing-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; align-items: stretch; }
+      .pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; align-items: stretch; }
       .pricing-grid .pricing-box { max-width: none; margin: 0; padding: 2.5rem 2rem; display: flex; flex-direction: column; position: relative; }
       .pricing-grid .price-big { font-size: clamp(2.1rem, 2.2vw, 2.7rem); }
       .pricing-grid .price-big + span { font-size: 1rem !important; }
@@ -280,7 +280,7 @@
 
       .new-badge { display: inline-block; font-family: "JetBrains Mono", monospace; font-size: 0.6rem; font-weight: 700; letter-spacing: 0.08em; background: rgba(245,200,66,0.15); color: var(--gold); border: 1px solid rgba(245,200,66,0.3); border-radius: 4px; padding: 0.1rem 0.4rem; margin-left: 0.4rem; vertical-align: middle; }
 
-      /* WHAT'S NEW V8.7 SECTION */
+      /* WHAT'S NEW V8.9 SECTION */
       .whatsnew-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1rem; }
       .whatsnew-item { background: rgba(245,200,66,0.04); border: 1px solid rgba(245,200,66,0.15); border-radius: 12px; padding: 1.2rem 1.4rem; }
       .whatsnew-item h4 { font-size: 0.9rem; color: var(--gold); margin-bottom: 0.4rem; }
@@ -301,7 +301,7 @@
       .reveal-delay-3 { transition-delay: 0.3s; }
 
       @media (max-width: 1100px) {
-        .pricing-grid { grid-template-columns: repeat(3, 1fr); }
+        .pricing-grid { grid-template-columns: repeat(2, 1fr); }
       }
       @media (max-width: 768px) {
         .nav-links { display: none; }
@@ -335,7 +335,7 @@
       <div class="nav-inner">
         <div class="logo">EAGLETRADEAVL</div>
         <ul class="nav-links">
-          <li><a href="#whatsnew" data-id="nav-new">V8.7 New</a></li>
+          <li><a href="#whatsnew" data-id="nav-new">V8.9 New</a></li>
           <li><a href="#filters" data-id="nav-filters">9 Filter</a></li>
           <li><a href="#risk" data-id="nav-risk">Risk Mgmt</a></li>
           <li><a href="#tier" data-id="nav-tier">Auto Tier</a></li>
@@ -365,7 +365,7 @@
       <div class="grid-bg"></div>
       <div style="position:relative;z-index:1">
         <div class="hero-badge">
-          <i class="fas fa-bolt"></i> VERSION 8.7 · MULTI-SYMBOL · MT5
+          <i class="fas fa-bolt"></i> VERSION 8.9 · MULTI-SYMBOL · MT5
         </div>
         <h1>
           <span class="grad-text">MULTI-SYMBOL</span><br />
@@ -379,7 +379,7 @@
           <strong style="color:var(--gold)">Manual GMT Offset Fallback</strong> untuk
           Gold, BTC, dan major forex pair. Dilengkapi mode
           <strong style="color:var(--gold)">EMA Basket Grid</strong> dengan
-          <strong style="color:var(--gold)">Stochastic Filter</strong> dan
+          <strong style="color:var(--gold)">Stochastic Filter</strong>, <strong style="color:var(--gold)">SND Entry M15</strong>, <strong style="color:var(--gold)">Grid Trailing SL</strong> dan
           <strong style="color:var(--gold)">EMA Pair Selector</strong> (9/20 – 50/200).
         </p>
         <div class="hero-warning" data-id="hero-warning">
@@ -413,34 +413,38 @@
           <span class="stat-label" data-id="stat-tf">Scalping TF</span>
         </div>
         <div class="stat-item">
-          <span class="stat-num">8.7</span>
+          <span class="stat-num">8.9</span>
           <span class="stat-label" data-id="stat-news">Latest Version</span>
         </div>
       </div>
     </div>
 
-    <!-- WHAT'S NEW V8.7 -->
+    <!-- WHAT'S NEW V8.9 -->
     <section class="section" id="whatsnew" style="background:rgba(245,200,66,0.02)">
       <div class="container">
         <div class="reveal" style="margin-bottom:2.5rem;text-align:center">
           <span class="section-label" data-id="new-label">Changelog</span>
           <h2 class="section-title" style="color:white">
-            <span data-id="new-title">Apa yang Baru di</span> <span class="grad-text">V8.7</span>
+            <span data-id="new-title">Apa yang Baru di</span> <span class="grad-text">V8.9</span>
           </h2>
           <div class="divider" style="margin:1rem auto 0"></div>
         </div>
         <div class="whatsnew-grid reveal">
           <div class="whatsnew-item">
-            <h4 data-id="wn1-title">EMA Pair Selector</h4>
-            <p data-id="wn1-desc">Pasangan EMA basket grid kini bisa dipilih langsung dari input: 9/20, 20/50, 50/100, atau 50/200 (default 50/100). Sesuaikan dengan karakter pasar tanpa mengubah kode.</p>
+            <h4 data-id="wn1-title">Grid SND Entry (Supply &amp; Demand M15)</h4>
+            <p data-id="wn1-desc">Entry pertama basket grid kini lewat pullback ke zona Supply &amp; Demand M15 (swing fractal). EA menunggu harga menyentuh zona, cek ulang bias EMA, lalu entry. Zona &amp; entry digambar di chart. Bisa dimatikan lewat GridSNDEnable.</p>
           </div>
           <div class="whatsnew-item">
-            <h4 data-id="wn2-title">Panel Mode Label</h4>
-            <p data-id="wn2-desc">Baris Mode di panel kini menampilkan timeframe + pasangan EMA terpilih (misal "M15 EMA 50/100"). Judul panel diperbarui menjadi EAGLE V8.7 META.</p>
+            <h4 data-id="wn2-title">Grid Trailing SL + One-Shot SL</h4>
+            <p data-id="wn2-desc">Trailing SL berbasis USD dari entry pertama, diikuti semua level: aktif saat profit ≥ $10, SL awal dikunci +$5, lalu naik $1 setiap profit naik $1. Dikombinasikan dengan One-Shot SL (trigger $7 → lock $5).</p>
           </div>
           <div class="whatsnew-item">
-            <h4 data-id="wn3-title">News Feed Update</h4>
-            <p data-id="wn3-desc">Sumber kalender ekonomi kini melalui nfs.faireconomy.media (feed ForexFactory) untuk koneksi yang lebih stabil dan cepat.</p>
+            <h4 data-id="wn3-title">Support Forex &amp; BTC</h4>
+            <p data-id="wn3-desc">Validasi simbol kini mencakup XAUUSD, BTC, dan major forex pair: EURUSD, USDJPY, GBPUSD, USDCHF, AUDUSD, USDCAD, NZDUSD. Simbol di luar daftar ditolak dengan alert.</p>
+          </div>
+          <div class="whatsnew-item">
+            <h4 data-id="wn4-title">Grid Cooldown + Step Manual</h4>
+            <p data-id="wn4-desc">Jarak level grid dihitung dari entry pertama dan diatur manual lewat GridStepPrice (default $3). Cooldown opsional (GridEntryCooldownMinutes) mencegah entry baru langsung setelah basket tertutup.</p>
           </div>
         </div>
       </div>
@@ -572,7 +576,7 @@
     <section class="section" id="tier" style="background:rgba(0,0,0,0.4)">
       <div class="container">
         <div class="reveal" style="margin-bottom:3rem;text-align:center">
-          <span class="section-label" data-id="tier-label">Fitur Unggulan V8.7</span>
+          <span class="section-label" data-id="tier-label">Fitur Unggulan V8.9</span>
           <h2 class="section-title" style="color:white">
             Auto Risk Tier <span class="new-badge">AUTO</span>
           </h2>
@@ -760,18 +764,20 @@
               EMA <span class="grad-text-purple">Basket Grid</span>
             </h2>
             <div class="divider"></div>
-            <p style="color:var(--sub);font-size:0.9rem;line-height:1.7;margin-bottom:1.5rem" data-id="h1g-desc">Mode strategi terpisah dengan <code style="color:var(--gold)">UseH1EMAGridMode = true</code>. EA berhenti menjalankan strategi M1 dan fokus penuh pada basket grid EMA (9/20, 20/50, 50/100, 50/200) + filter Stochastic.</p>
+            <p style="color:var(--sub);font-size:0.9rem;line-height:1.7;margin-bottom:1.5rem" data-id="h1g-desc">Mode strategi terpisah dengan <code style="color:var(--gold)">UseH1EMAGridMode = true</code>. EA berhenti menjalankan strategi M1 dan fokus penuh pada basket grid EMA (9/20, 20/50, 50/100, 50/200) + entry SND M15 + filter Stochastic + Grid Trailing SL.</p>
             <ul class="checklist">
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li1">EMA Pair pilihan: 9/20, 20/50, 50/100, 50/200 (default 50/100) pada timeframe pilihan (M1 – D1)</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li2">True Cross: entry hanya saat EMA benar-benar memotong</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li3">False Cross: entry saat EMA fast di atas/bawah EMA slow</span></li>
-              <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li4">Lot tetap 0.01 – 1.00, step grid otomatis ($1 per 0.01 lot)</span></li>
+              <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li4">Lot tetap 0.01 – 1.00, jarak level grid manual lewat GridStepPrice (default $3)</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li5">Grid satu arah dari entry pertama, default 5 level (bisa diatur)</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li6">Stochastic Filter: blokir SELL saat K &lt; 10, BUY saat K &gt; 90 (TF M5–H1)</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li7">Stochastic Cross: tutup basket lama &amp; buka basket baru (cross 7/90)</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li8">One-Shot SL: kunci SL semua level di +$5 saat entry pertama profit $7</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li9">Basket TP $30 / Loss $130 default (bisa dinonaktifkan)</span></li>
               <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li10">Smart Daily Target + cooldown antar basket + lock harian</span></li>
+              <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li11">Grid SND Entry: entry pertama via pullback ke zona Supply &amp; Demand M15</span></li>
+              <li><i class="fas fa-check-circle"></i> <span data-id="h1g-li12">Grid Trailing SL: aktif di profit $10, lock $5, step $1 (semua level ikut)</span></li>
             </ul>
           </div>
           <div class="reveal reveal-delay-1">
@@ -790,10 +796,13 @@
                 <tr><td>EnableGridOneShotSL</td><td data-id="h1g-p9">Trigger $7 → Lock $5</td></tr>
                 <tr><td>Stoch Filter / Cross</td><td data-id="h1g-p10">K&lt;10 / K&gt;90 · cross 7/90 · TF M5–H1</td></tr>
                 <tr><td>GridEntryCooldownMinutes</td><td data-id="h1g-p11">0 = off (opsional)</td></tr>
+                <tr><td>GridSNDEnable</td><td data-id="h1g-p12">true (entry via zona SND M15)</td></tr>
+                <tr><td>EnableGridTrailing</td><td data-id="h1g-p13">Start $10 → Lock $5 · Step $1</td></tr>
+                <tr><td>GridStepPrice</td><td data-id="h1g-p14">$3 (manual)</td></tr>
               </table>
             </div>
             <div class="panel-mockup" style="margin-top:1.5rem">
-              <div class="pm-title">EAGLE V8.7 META</div>
+              <div class="pm-title">EAGLE V8.9 META</div>
               <div class="pm-section">── LICENSE ──</div>
               <div class="pm-row"><span class="pm-key">Status</span><span class="pm-val c-green">ACTIVE (LIFETIME)</span></div>
               <div class="pm-row"><span class="pm-key">Expires</span><span class="pm-val c-white">LIFETIME</span></div>
@@ -857,6 +866,47 @@
               <div style="margin-top:0.8rem">
                 <span class="filter-param">K=5 D=3 Slow=3</span>
                 <span class="filter-param">TF: M5 – H1</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SND ENTRY -->
+        <div style="margin-top:4rem">
+          <div class="reveal" style="text-align:center;margin-bottom:2rem">
+            <span class="section-label" data-id="snd-label">Grid Entry · Supply &amp; Demand</span>
+            <h2 class="section-title" style="color:white">
+              Supply &amp; Demand <span class="grad-text-purple">Entry M15</span>
+            </h2>
+            <div class="divider" style="margin:1rem auto 0"></div>
+            <p class="section-desc" style="margin:0 auto" data-id="snd-desc">Entry pertama basket tidak lagi langsung masuk saat sinyal EMA, tetapi menunggu pullback ke zona Supply &amp; Demand M15 untuk harga entry yang lebih baik.</p>
+          </div>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.5rem">
+            <div class="card reveal" style="border-color:rgba(74,222,128,0.25)">
+              <div class="icon-badge ib-green"><i class="fas fa-layer-group"></i></div>
+              <h4 style="font-size:0.95rem;margin-bottom:0.5rem;color:white" data-id="snd1-title">Deteksi Zona</h4>
+              <p style="font-size:0.82rem;color:var(--sub);line-height:1.6" data-id="snd1-desc">Swing fractal (5 bar kiri/kanan) dari 96 bar M15 terakhir menjadi zona Supply &amp; Demand, dengan buffer 100 poin.</p>
+              <div style="margin-top:0.8rem">
+                <span class="filter-param">Fractal 5 bar</span>
+                <span class="filter-param">Lookback 96 M15</span>
+              </div>
+            </div>
+            <div class="card reveal reveal-delay-1" style="border-color:rgba(124,58,237,0.25)">
+              <div class="icon-badge ib-purple"><i class="fas fa-bullseye"></i></div>
+              <h4 style="font-size:0.95rem;margin-bottom:0.5rem;color:white" data-id="snd2-title">Pullback Entry</h4>
+              <p style="font-size:0.82rem;color:var(--sub);line-height:1.6" data-id="snd2-desc">EA menunggu harga menyentuh zona (maks 96 bar M15), melewati sinyal jika zona lebih jauh dari 3× ATR M15, dan cek ulang bias EMA saat harga menyentuh zona.</p>
+              <div style="margin-top:0.8rem">
+                <span class="filter-param">Max 3× ATR</span>
+                <span class="filter-param">Wait 96 bar</span>
+              </div>
+            </div>
+            <div class="card reveal reveal-delay-2" style="border-color:rgba(34,211,238,0.25)">
+              <div class="icon-badge ib-cyan"><i class="fas fa-chart-area"></i></div>
+              <h4 style="font-size:0.95rem;margin-bottom:0.5rem;color:white" data-id="snd3-title">Visual di Chart</h4>
+              <p style="font-size:0.82rem;color:var(--sub);line-height:1.6" data-id="snd3-desc">Zona supply/demand M15 digambar langsung di chart dan entry yang tereksekusi ditandai panah. Keduanya bisa dimatikan.</p>
+              <div style="margin-top:0.8rem">
+                <span class="filter-param">GridSNDShowZones</span>
+                <span class="filter-param">GridSNDShowEntries</span>
               </div>
             </div>
           </div>
@@ -941,7 +991,7 @@
             </ul>
           </div>
           <div class="panel-mockup reveal reveal-delay-1">
-            <div class="pm-title">⚡ EAGLE V8.7 META ⚡</div>
+            <div class="pm-title">⚡ EAGLE V8.9 META ⚡</div>
             <div class="pm-section">── LICENSE ──</div>
             <div class="pm-row"><span class="pm-key">Status</span><span class="pm-val c-green">ACTIVE (LIFETIME)</span></div>
             <div class="pm-row"><span class="pm-key">Expires</span><span class="pm-val c-white">LIFETIME</span></div>
@@ -1002,11 +1052,14 @@
               <tr><td data-id="spec-gridmode">EMA Grid Mode</td><td data-id="spec-gridmode-val">Ya (EMA Pair Selector, mode terpisah)</td></tr>
               <tr><td data-id="spec-emapair">EMA Pair</td><td data-id="spec-emapair-val">9/20, 20/50, 50/100, 50/200 (default 50/100)</td></tr>
               <tr><td data-id="spec-gridlot">Grid Lot</td><td data-id="spec-gridlot-val">Dropdown 0.01 – 1.00</td></tr>
-              <tr><td data-id="spec-gridstep">Grid Step</td><td data-id="spec-gridstep-val">Otomatis ($1 per 0.01 lot)</td></tr>
+              <tr><td data-id="spec-gridstep">Grid Step</td><td data-id="spec-gridstep-val">Manual (GridStepPrice, default $3)</td></tr>
               <tr><td data-id="spec-gridlevels">Grid Max Level</td><td data-id="spec-gridlevels-val">5 default (bisa diatur)</td></tr>
               <tr><td data-id="spec-gridbt">Basket TP / Loss</td><td data-id="spec-gridbt-val">$30 / $130 default (bisa off)</td></tr>
               <tr><td data-id="spec-gridsltp">Fixed SL/TP Basket</td><td data-id="spec-gridsltp-val">SL $11 / TP $10 dari entry pertama</td></tr>
               <tr><td data-id="spec-oneshot">One-Shot Grid SL</td><td data-id="spec-oneshot-val">Trigger $7 → Lock $5</td></tr>
+              <tr><td data-id="spec-gridtrail">Grid Trailing SL</td><td data-id="spec-gridtrail-val">Start $10 → Lock $5 · Step $1</td></tr>
+              <tr><td data-id="spec-snd">SND Entry (M15)</td><td data-id="spec-snd-val">Ya (Supply &amp; Demand pullback, opsional)</td></tr>
+              <tr><td data-id="spec-gridcd">Grid Cooldown</td><td data-id="spec-gridcd-val">Opsional (GridEntryCooldownMinutes, default off)</td></tr>
               <tr><td data-id="spec-stoch">Stochastic Grid</td><td data-id="spec-stoch-val">Filter + Cross Entry (TF M5–H1)</td></tr>
               <tr><td data-id="spec-losscooldown">Loss Cooldown</td><td data-id="spec-losscooldown-val">5 menit default (bisa off)</td></tr>
               <tr><td data-id="spec-bounce">SR Bounce Entry</td><td data-id="spec-bounce-val">Ya (EnableBounceEntry)</td></tr>
@@ -1014,7 +1067,7 @@
               <tr><td>MagicNumber</td><td>777 (default)</td></tr>
               <tr><td data-id="spec-deposit">Min Deposit</td><td data-id="spec-deposit-val">Rekomendasi $100+</td></tr>
               <tr><td data-id="spec-state">State Persistence</td><td>GlobalVariables MT5</td></tr>
-              <tr><td data-id="spec-version">Versi</td><td>8.7</td></tr>
+              <tr><td data-id="spec-version">Versi</td><td>8.9</td></tr>
             </table>
           </div>
           <div class="reveal reveal-delay-1">
@@ -1059,20 +1112,20 @@
           <!-- STANDARD -->
           <div class="pricing-box reveal">
             <div><span class="tag tag-purple" style="font-size:0.7rem" data-id="pk1-name">STANDARD</span></div>
-            <h3 style="font-size:1.1rem;color:var(--sub);margin:1rem 0 0.5rem" data-id="pk1-dur">Lisensi 1 Bulan</h3>
+            <h3 style="font-size:1.1rem;color:var(--sub);margin:1rem 0 0.5rem" data-id="pk1-dur">Lisensi 14 Hari</h3>
             <div style="margin-bottom:1.5rem">
               <span class="price-currency">Rp</span>
               <span class="price-big">150.000</span>
-              <span style="font-family:'Orbitron',monospace;font-size:1.4rem;color:var(--sub)"> / $13</span>
+              <span style="font-family:'Orbitron',monospace;font-size:1.4rem;color:var(--sub)"> / $12</span>
             </div>
             <div style="margin-bottom:1rem">
-              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk1-f1">Lisensi 1 ID akun MT5 · berlaku 1 bulan</span></div>
+              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk1-f1">Lisensi 1 ID akun MT5 · berlaku 14 hari</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk1-f2">Multi-symbol support + 9 layer filter + Auto Risk Tier</span></div>
-              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk1-f3">EMA Basket Grid + Stochastic Filter/Cross + True/False Cross</span></div>
+              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk1-f3">EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk1-f4">Panel real-time + set file rekomendasi</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk1-f5">Panduan setting & instalasi + support WhatsApp</span></div>
             </div>
-            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.7%20MULTI-SYMBOL%20-%20Paket%20STANDARD%20(1%20Bulan)%20Rp%20150.000%20/%20%2413" class="btn-order">
+            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.9%20MULTI-SYMBOL%20-%20Paket%20STANDARD%20(14%20Hari)%20Rp%20150.000%20/%20%2412" class="btn-order">
               <i class="fab fa-whatsapp"></i>
               <span data-id="btn-order">Pesan via WhatsApp</span>
             </a>
@@ -1081,20 +1134,20 @@
           <!-- PREMIUM -->
           <div class="pricing-box reveal reveal-delay-1">
             <div><span class="tag tag-gold" style="font-size:0.7rem" data-id="pk2-name">PREMIUM</span></div>
-            <h3 style="font-size:1.1rem;color:var(--sub);margin:1rem 0 0.5rem" data-id="pk2-dur">Lisensi 4 Bulan</h3>
+            <h3 style="font-size:1.1rem;color:var(--sub);margin:1rem 0 0.5rem" data-id="pk2-dur">Lisensi 1 Bulan</h3>
             <div style="margin-bottom:1.5rem">
               <span class="price-currency">Rp</span>
-              <span class="price-big">350.000</span>
-              <span style="font-family:'Orbitron',monospace;font-size:1.4rem;color:var(--sub)"> / $25</span>
+              <span class="price-big">200.000</span>
+              <span style="font-family:'Orbitron',monospace;font-size:1.4rem;color:var(--sub)"> / $16</span>
             </div>
             <div style="margin-bottom:1rem">
-              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk2-f1">Lisensi 2 ID akun MT5 · berlaku 3 bulan</span></div>
+              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk2-f1">Lisensi 1 ID akun MT5 · berlaku 1 bulan</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk2-f2">Multi-symbol support + 9 layer filter + Auto Risk Tier</span></div>
-              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk2-f3">EMA Basket Grid + Stochastic Filter/Cross + True/False Cross</span></div>
+              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk2-f3">EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk2-f4">Panel real-time + set file + panduan instalasi</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk2-f5">Update versi minor gratis + prioritas support</span></div>
             </div>
-            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.7%20MULTI-SYMBOL%20-%20Paket%20PREMIUM%20(4%20Bulan)%20Rp%20350.000%20/%20%2425" class="btn-order">
+            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.9%20MULTI-SYMBOL%20-%20Paket%20PREMIUM%20(1%20Bulan)%20Rp%20200.000%20/%20%2416" class="btn-order">
               <i class="fab fa-whatsapp"></i>
               <span data-id="btn-order">Pesan via WhatsApp</span>
             </a>
@@ -1113,33 +1166,11 @@
             <div style="margin-bottom:1rem">
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk3-f1">Lisensi 3 ID akun MT5 · tanpa kedaluwarsa</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk3-f2">Multi-symbol support + 9 layer filter + Auto Risk Tier</span></div>
-              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk3-f3">EMA Basket Grid + Stochastic Filter/Cross + True/False Cross</span></div>
+              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk3-f3">EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk3-f4">Panel real-time + set file + panduan instalasi</span></div>
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk3-f5">Update versi minor gratis + prioritas support</span></div>
             </div>
-            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.7%20MULTI-SYMBOL%20-%20Paket%20PROFESIONAL%20(Permanen)%20Rp%20500.000%20/%20%2435" class="btn-order">
-              <i class="fab fa-whatsapp"></i>
-              <span data-id="btn-order">Pesan via WhatsApp</span>
-            </a>
-          </div>
-
-          <!-- UNLIMITED ID 1 BULAN -->
-          <div class="pricing-box reveal reveal-delay-3">
-            <div><span class="tag tag-cyan" style="font-size:0.7rem" data-id="pk5-name">UNLIMITED ID</span></div>
-            <h3 style="font-size:1.1rem;color:var(--sub);margin:1rem 0 0.5rem" data-id="pk5-dur">Lisensi 1 Bulan · Tanpa Batas ID</h3>
-            <div style="margin-bottom:1.5rem">
-              <span class="price-currency">Rp</span>
-              <span class="price-big">400.000</span>
-              <span style="font-family:'Orbitron',monospace;font-size:1.4rem;color:var(--sub)"> / $30</span>
-            </div>
-            <div style="margin-bottom:1rem">
-              <div class="feature-check"><i class="fas fa-infinity"></i><span data-id="pk5-f1">Lisensi 1 bulan untuk ID akun MT5 tanpa batas</span></div>
-              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk5-f2">Gunakan EA di semua ID akun MT5 Anda selama 1 bulan</span></div>
-              <div class="feature-check"><i class="fas fa-unlock"></i><span data-id="pk5-f3">Tanpa pendaftaran atau aktivasi ID akun terlebih dahulu</span></div>
-              <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk5-f4">Semua fitur EA multi-symbol + set file + panduan instalasi</span></div>
-              <div class="feature-check"><i class="fas fa-star"></i><span data-id="pk5-f5">Support WhatsApp + update minor selama periode aktif</span></div>
-            </div>
-            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.7%20MULTI-SYMBOL%20-%20Paket%20UNLIMITED%20ID%20(1%20Bulan)%20Rp%20400.000%20/%20%2430" class="btn-order">
+            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.9%20MULTI-SYMBOL%20-%20Paket%20PROFESIONAL%20(Permanen)%20Rp%20500.000%20/%20%2435" class="btn-order">
               <i class="fab fa-whatsapp"></i>
               <span data-id="btn-order">Pesan via WhatsApp</span>
             </a>
@@ -1162,7 +1193,7 @@
               <div class="feature-check"><i class="fas fa-check-circle"></i><span data-id="pk4-f4">Semua fitur EA multi-symbol + set file + panduan instalasi</span></div>
               <div class="feature-check"><i class="fas fa-star"></i><span data-id="pk4-f5">Prioritas support WhatsApp + update minor gratis</span></div>
             </div>
-            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.7%20MULTI-SYMBOL%20-%20Paket%20UNLIMITED%20(ID%20MT5%20tanpa%20batas)%20Rp%201.600.000%20/%20%24100" class="btn-order">
+            <a href="https://wa.me/6289528311840?text=Halo,%20saya%20tertarik%20order%20EA%20EAGLETRADEAVL%20V8.9%20MULTI-SYMBOL%20-%20Paket%20UNLIMITED%20(ID%20MT5%20tanpa%20batas)%20Rp%201.600.000%20/%20%24100" class="btn-order">
               <i class="fab fa-whatsapp"></i>
               <span data-id="btn-order">Pesan via WhatsApp</span>
             </a>
@@ -1201,7 +1232,7 @@
           <a href="#" onclick="openPopup('terms')" data-id="footer-terms">Terms</a>
           <a href="#" onclick="openPopup('risk')" data-id="footer-risk">Risk Disclosure</a>
         </div>
-        <p style="color:var(--muted);font-size:0.82rem;margin-top:0.5rem">&copy; 2025 EAGLETRADEAVL. All rights reserved. · V8.7</p>
+        <p style="color:var(--muted);font-size:0.82rem;margin-top:0.5rem">&copy; 2025 EAGLETRADEAVL. All rights reserved. · V8.9</p>
         <p style="color:var(--muted);font-size:0.82rem;margin-top:0.3rem"><i class="fab fa-whatsapp" style="color:#22c55e"></i> 0895-2831-1840 · eagletradeavl.my.id</p>
       </div>
     </footer>
@@ -1217,7 +1248,7 @@
     <script>
       const translations = {
         id: {
-          "nav-new": "V8.7 New",
+          "nav-new": "V8.9 New",
           "nav-filters": "9 Filter",
           "nav-risk": "Risk Mgmt",
           "nav-tier": "Auto Tier",
@@ -1225,7 +1256,7 @@
           "nav-panel": "Panel",
           "nav-price": "Harga",
           "nav-h1grid": "EMA Grid",
-          "hero-sub": 'Expert Advisor otomatis berbasis <strong style="color:white">Price Action M1</strong> dengan <strong style="color:white">9 layer filter</strong> berlapis + <strong style="color:var(--gold)">Auto Risk Tier</strong> + <strong style="color:var(--gold)">Manual GMT Offset Fallback</strong> untuk Gold, BTC, dan major forex pair. Dilengkapi mode <strong style="color:var(--gold)">EMA Basket Grid</strong> dengan <strong style="color:var(--gold)">Stochastic Filter</strong> dan <strong style="color:var(--gold)">EMA Pair Selector</strong> (9/20 – 50/200).',
+          "hero-sub": 'Expert Advisor otomatis berbasis <strong style="color:white">Price Action M1</strong> dengan <strong style="color:white">9 layer filter</strong> berlapis + <strong style="color:var(--gold)">Auto Risk Tier</strong> + <strong style="color:var(--gold)">Manual GMT Offset Fallback</strong> untuk Gold, BTC, dan major forex pair. Dilengkapi mode <strong style="color:var(--gold)">EMA Basket Grid</strong> dengan <strong style="color:var(--gold)">Stochastic Filter</strong>, <strong style="color:var(--gold)">SND Entry M15</strong>, <strong style="color:var(--gold)">Grid Trailing SL</strong> dan <strong style="color:var(--gold)">EMA Pair Selector</strong> (9/20 – 50/200).',
           "hero-warning": '<i class="fas fa-exclamation-triangle"></i> Trading memiliki risiko tinggi. EA adalah alat bantu teknis, bukan mesin uang.',
           "btn-get": "Dapatkan Sekarang",
           "btn-see-filter": "Lihat 9 Filter",
@@ -1235,12 +1266,14 @@
           "stat-news": "Latest Version",
           "new-label": "Changelog",
           "new-title": "Apa yang Baru di",
-          "wn1-title": "EMA Pair Selector",
-          "wn1-desc": "Pasangan EMA basket grid kini bisa dipilih langsung dari input: 9/20, 20/50, 50/100, atau 50/200 (default 50/100). Sesuaikan dengan karakter pasar tanpa mengubah kode.",
-          "wn2-title": "Panel Mode Label",
-          "wn2-desc": "Baris Mode di panel kini menampilkan timeframe + pasangan EMA terpilih (misal \"M15 EMA 50/100\"). Judul panel diperbarui menjadi EAGLE V8.7 META.",
-          "wn3-title": "News Feed Update",
-          "wn3-desc": "Sumber kalender ekonomi kini melalui nfs.faireconomy.media (feed ForexFactory) untuk koneksi yang lebih stabil dan cepat.",
+          "wn1-title": "Grid SND Entry (Supply &amp; Demand M15)",
+          "wn1-desc": "Entry pertama basket grid kini lewat pullback ke zona Supply &amp; Demand M15 (swing fractal). EA menunggu harga menyentuh zona, cek ulang bias EMA, lalu entry. Zona &amp; entry digambar di chart. Bisa dimatikan lewat GridSNDEnable.",
+          "wn2-title": "Grid Trailing SL + One-Shot SL",
+          "wn2-desc": "Trailing SL berbasis USD dari entry pertama, diikuti semua level: aktif saat profit ≥ $10, SL awal dikunci +$5, lalu naik $1 setiap profit naik $1. Dikombinasikan dengan One-Shot SL (trigger $7 → lock $5).",
+          "wn3-title": "Support Forex &amp; BTC",
+          "wn3-desc": "Validasi simbol kini mencakup XAUUSD, BTC, dan major forex pair: EURUSD, USDJPY, GBPUSD, USDCHF, AUDUSD, USDCAD, NZDUSD. Simbol di luar daftar ditolak dengan alert.",
+          "wn4-title": "Grid Cooldown + Step Manual",
+          "wn4-desc": "Jarak level grid dihitung dari entry pertama dan diatur manual lewat GridStepPrice (default $3). Cooldown opsional (GridEntryCooldownMinutes) mencegah entry baru langsung setelah basket tertutup.",
           "sec-label-filter": "Sistem Proteksi",
           "sec-title-filter": "9 Layer Filter Entry",
           "sec-desc-filter": "Setiap entry melewati 9 filter berlapis secara berurutan. Semua harus lolos baru order dikirim.",
@@ -1263,7 +1296,7 @@
           "f8-tag": "Relevant High Impact",
           "f9-title": "Market Hours + Session Filter",
           "f9-desc": 'Proteksi jam pasar: <strong style="color:#fb923c">blokir entry</strong> sebelum tutup, <strong style="color:#fb923c">force close</strong> saat mendekati tutup, <strong style="color:#fb923c">tunggu stabilisasi</strong> setelah buka. Sesi Asian (00–08), London (08–13), NY (13–24).',
-          "tier-label": "Fitur Unggulan V8.7",
+          "tier-label": "Fitur Unggulan V8.9",
           "tier-desc": 'Lot size, SL, TP, Trailing, BE, dan MaxProfit/Day otomatis menyesuaikan berdasarkan balance. Aktifkan dengan <code style="color:var(--gold)">UseAutoRiskTier = true</code>.',
           "th-balance": "Balance",
           "th-trail": "Trail Start",
@@ -1312,17 +1345,19 @@
           "grid-p3": "300 poin",
           "grid-p4": "false (opsional)",
           "h1g-label": "Mode Baru · EMA Grid + Stoch",
-          "h1g-desc": 'Mode strategi terpisah dengan <code style="color:var(--gold)">UseH1EMAGridMode = true</code>. EA berhenti menjalankan strategi M1 dan fokus penuh pada basket grid EMA (9/20, 20/50, 50/100, 50/200) + filter Stochastic.',
+          "h1g-desc": 'Mode strategi terpisah dengan <code style="color:var(--gold)">UseH1EMAGridMode = true</code>. EA berhenti menjalankan strategi M1 dan fokus penuh pada basket grid EMA (9/20, 20/50, 50/100, 50/200) + entry SND M15 + filter Stochastic + Grid Trailing SL.',
           "h1g-li1": "EMA Pair pilihan: 9/20, 20/50, 50/100, 50/200 (default 50/100) pada timeframe pilihan (M1 – D1)",
           "h1g-li2": "True Cross: entry hanya saat EMA benar-benar memotong",
           "h1g-li3": "False Cross: entry saat EMA fast di atas/bawah EMA slow",
-          "h1g-li4": "Lot tetap 0.01 – 1.00, step grid otomatis ($1 per 0.01 lot)",
+          "h1g-li4": "Lot tetap 0.01 – 1.00, jarak level grid manual lewat GridStepPrice (default $3)",
           "h1g-li5": "Grid satu arah dari entry pertama, default 5 level (bisa diatur)",
           "h1g-li6": "Stochastic Filter: blokir SELL saat K < 10, BUY saat K > 90 (TF M5–H1)",
           "h1g-li7": "Stochastic Cross: tutup basket lama & buka basket baru (cross 7/90)",
           "h1g-li8": "One-Shot SL: kunci SL semua level di +$5 saat entry pertama profit $7",
           "h1g-li9": "Basket TP $30 / Loss $130 default (bisa dinonaktifkan)",
           "h1g-li10": "Smart Daily Target + cooldown antar basket + lock harian",
+          "h1g-li11": "Grid SND Entry: entry pertama via pullback ke zona Supply &amp; Demand M15",
+          "h1g-li12": "Grid Trailing SL: aktif di profit $10, lock $5, step $1 (semua level ikut)",
           "h1g-param-title": "Parameter EMA Grid",
           "h1g-p1": "true (terpisah dari mode M1)",
           "h1g-p2b": "9/20 · 20/50 · 50/100 · 50/200",
@@ -1336,6 +1371,9 @@
           "h1g-p9": "Trigger $7 → Lock $5",
           "h1g-p10": "K<10 / K>90 · cross 7/90 · TF M5–H1",
           "h1g-p11": "0 = off (opsional)",
+          "h1g-p12": "true (entry via zona SND M15)",
+          "h1g-p13": "Start $10 → Lock $5 · Step $1",
+          "h1g-p14": "$3 (manual)",
           "stoch-label": "Grid Filter · Stochastic",
           "stoch-desc": "Dua lapis proteksi Stochastic untuk mode EMA Basket Grid: block filter mencegah entry melawan ekstrem, cross entry menangkap pembalikan di zona jenuh.",
           "st1-title": "Block Filter",
@@ -1344,6 +1382,14 @@
           "st2-desc": "StochCrossEntry membuka entry baru saat K memotong D: cross di bawah 7 = BUY, cross di atas 90 = SELL. Basket lama ditutup otomatis dan basket baru dibuka.",
           "st3-title": "Parameter Fleksibel",
           "st3-desc": "Stochastic K/D 5/3/3 dengan timeframe pilihan: M5, M15, M30, atau H1 (default). Level block dan cross semuanya bisa disesuaikan.",
+          "snd-label": "Grid Entry · Supply &amp; Demand",
+          "snd-desc": "Entry pertama basket tidak lagi langsung masuk saat sinyal EMA, tetapi menunggu pullback ke zona Supply &amp; Demand M15 untuk harga entry yang lebih baik.",
+          "snd1-title": "Deteksi Zona",
+          "snd1-desc": "Swing fractal (5 bar kiri/kanan) dari 96 bar M15 terakhir menjadi zona Supply &amp; Demand, dengan buffer 100 poin.",
+          "snd2-title": "Pullback Entry",
+          "snd2-desc": "EA menunggu harga menyentuh zona (maks 96 bar M15), melewati sinyal jika zona lebih jauh dari 3× ATR M15, dan cek ulang bias EMA saat harga menyentuh zona.",
+          "snd3-title": "Visual di Chart",
+          "snd3-desc": "Zona supply/demand M15 digambar langsung di chart dan entry yang tereksekusi ditandai panah. Keduanya bisa dimatikan.",
           "news-label": "News Protection",
           "news-title1": "Proteksi Berita",
           "news-title2": "High Impact",
@@ -1395,7 +1441,7 @@
           "spec-gridlot": "Grid Lot",
           "spec-gridlot-val": "Dropdown 0.01 – 1.00",
           "spec-gridstep": "Grid Step",
-          "spec-gridstep-val": "Otomatis ($1 per 0.01 lot)",
+          "spec-gridstep-val": "Manual (GridStepPrice, default $3)",
           "spec-gridlevels": "Grid Max Level",
           "spec-gridlevels-val": "5 default (bisa diatur)",
           "spec-gridbt": "Basket TP / Loss",
@@ -1404,6 +1450,12 @@
           "spec-gridsltp-val": "SL $11 / TP $10 dari entry pertama",
           "spec-oneshot": "One-Shot Grid SL",
           "spec-oneshot-val": "Trigger $7 → Lock $5",
+          "spec-gridtrail": "Grid Trailing SL",
+          "spec-gridtrail-val": "Start $10 → Lock $5 · Step $1",
+          "spec-snd": "SND Entry (M15)",
+          "spec-snd-val": "Ya (Supply &amp; Demand pullback, opsional)",
+          "spec-gridcd": "Grid Cooldown",
+          "spec-gridcd-val": "Opsional (GridEntryCooldownMinutes, default off)",
           "spec-stoch": "Stochastic Grid",
           "spec-stoch-val": "Filter + Cross Entry (TF M5–H1)",
           "spec-losscooldown": "Loss Cooldown",
@@ -1438,25 +1490,25 @@
           "price-title1": "Paket",
           "price-title2": "Pilihan",
           "pk1-name": "STANDARD",
-          "pk1-dur": "Lisensi 1 Bulan",
-          "pk1-f1": "Lisensi 1 ID MT5 · berlaku 1 bulan",
+          "pk1-dur": "Lisensi 14 Hari",
+          "pk1-f1": "Lisensi 1 ID akun MT5 · berlaku 14 hari",
           "pk1-f2": "Multi-symbol support + 9 layer filter + Auto Risk Tier",
-          "pk1-f3": "EMA Basket Grid + Stochastic Filter/Cross + True/False Cross",
+          "pk1-f3": "EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL",
           "pk1-f4": "Panel real-time + set file rekomendasi",
           "pk1-f5": "Panduan setting & instalasi + support WhatsApp",
           "pk-popular": "PALING LARIS",
           "pk2-name": "PREMIUM",
-          "pk2-dur": "Lisensi 4 Bulan",
-          "pk2-f1": "Lisensi 2 ID akun MT5 · berlaku 3 bulan",
+          "pk2-dur": "Lisensi 1 Bulan",
+          "pk2-f1": "Lisensi 1 ID akun MT5 · berlaku 1 bulan",
           "pk2-f2": "Multi-symbol support + 9 layer filter + Auto Risk Tier",
-          "pk2-f3": "EMA Basket Grid + Stochastic Filter/Cross + True/False Cross",
+          "pk2-f3": "EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL",
           "pk2-f4": "Panel real-time + set file + panduan instalasi",
           "pk2-f5": "Update versi minor gratis + prioritas support",
           "pk3-name": "PROFESIONAL",
           "pk3-dur": "Lisensi Permanen",
           "pk3-f1": "Lisensi 3 ID akun MT5 · tanpa kedaluwarsa",
           "pk3-f2": "Multi-symbol support + 9 layer filter + Auto Risk Tier",
-          "pk3-f3": "EMA Basket Grid + Stochastic Filter/Cross + True/False Cross",
+          "pk3-f3": "EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL",
           "pk3-f4": "Panel real-time + set file + panduan instalasi",
            "pk3-f5": "Update versi minor gratis + prioritas support",
            "pk-unlimited-badge": "AKSES TANPA BATAS",
@@ -1467,13 +1519,6 @@
            "pk4-f3": "Tanpa pendaftaran atau aktivasi ID akun terlebih dahulu",
            "pk4-f4": "Semua fitur EA multi-symbol + set file + panduan instalasi",
            "pk4-f5": "Prioritas support WhatsApp + update minor gratis",
-           "pk5-name": "UNLIMITED ID",
-           "pk5-dur": "Lisensi 1 Bulan · Tanpa Batas ID",
-           "pk5-f1": "Lisensi 1 bulan untuk ID akun MT5 tanpa batas",
-           "pk5-f2": "Gunakan EA di semua ID akun MT5 Anda selama 1 bulan",
-           "pk5-f3": "Tanpa pendaftaran atau aktivasi ID akun terlebih dahulu",
-           "pk5-f4": "Semua fitur EA multi-symbol + set file + panduan instalasi",
-           "pk5-f5": "Support WhatsApp + update minor selama periode aktif",
            "btn-order": "Pesan via WhatsApp",
           "nr-title": "⚠ KEBIJAKAN TIDAK ADA PENGEMBALIAN DANA",
           "nr-desc": "Pembelian bersifat <strong>final dan tidak dapat dikembalikan</strong>. Karena produk ini adalah perangkat lunak digital (EA/file .ex5) yang langsung dikirim setelah pembayaran, kami <strong>tidak menerima refund</strong> dalam kondisi apapun. Pastikan Anda membaca seluruh deskripsi produk dan memahami cara kerja EA sebelum melakukan pembelian.",
@@ -1482,7 +1527,7 @@
           "disclaimer-title": "PERINGATAN RISIKO:",
           "footer-about": "About", "footer-privacy": "Privacy", "footer-terms": "Terms", "footer-risk": "Risk Disclosure",
           popup_about_title: "About",
-          popup_about_body: "EAGLETRADEAVL V8.7 menyediakan EA trading multi-symbol untuk Gold, BTC, dan major forex pair dengan 9 layer filter, Auto Risk Tier 8 tier, EMA Basket Grid + Stochastic Filter, Manual GMT Fallback, dan Debug Log untuk proteksi dan transparansi maksimal.",
+          popup_about_body: "EAGLETRADEAVL V8.9 menyediakan EA trading multi-symbol untuk Gold, BTC, dan major forex pair dengan 9 layer filter, Auto Risk Tier 8 tier, EMA Basket Grid + SND Entry M15 + Stochastic Filter + Grid Trailing SL, Manual GMT Fallback, dan Debug Log untuk proteksi dan transparansi maksimal.",
           popup_privacy_title: "Privacy Policy",
           popup_privacy_body: "Kami tidak menyimpan data pribadi pengguna tanpa izin. Semua transaksi aman dan terenkripsi.",
           popup_terms_title: "Terms & Conditions",
@@ -1491,7 +1536,7 @@
           popup_risk_body: "Trading memiliki risiko tinggi. EA adalah alat bantu teknis. Gunakan money management dengan bijak dan hanya gunakan modal yang siap Anda risikokan.",
         },
         en: {
-          "nav-new": "V8.7 New",
+          "nav-new": "V8.9 New",
           "nav-filters": "9 Filters",
           "nav-risk": "Risk Mgmt",
           "nav-tier": "Auto Tier",
@@ -1499,7 +1544,7 @@
           "nav-panel": "Panel",
           "nav-price": "Pricing",
           "nav-h1grid": "EMA Grid",
-          "hero-sub": 'Fully automated Expert Advisor based on <strong style="color:white">Price Action M1</strong> with <strong style="color:white">9 layered filters</strong> + <strong style="color:var(--gold)">Auto Risk Tier</strong> + <strong style="color:var(--gold)">Manual GMT Offset Fallback</strong> for Gold, BTC, and major forex pairs. Plus a dedicated <strong style="color:var(--gold)">EMA Basket Grid</strong> mode with <strong style="color:var(--gold)">Stochastic Filter</strong> and <strong style="color:var(--gold)">EMA Pair Selector</strong> (9/20 – 50/200).',
+          "hero-sub": 'Fully automated Expert Advisor based on <strong style="color:white">Price Action M1</strong> with <strong style="color:white">9 layered filters</strong> + <strong style="color:var(--gold)">Auto Risk Tier</strong> + <strong style="color:var(--gold)">Manual GMT Offset Fallback</strong> for Gold, BTC, and major forex pairs. Plus a dedicated <strong style="color:var(--gold)">EMA Basket Grid</strong> mode with <strong style="color:var(--gold)">Stochastic Filter</strong>, <strong style="color:var(--gold)">SND Entry M15</strong>, <strong style="color:var(--gold)">Grid Trailing SL</strong> and <strong style="color:var(--gold)">EMA Pair Selector</strong> (9/20 – 50/200).',
           "hero-warning": '<i class="fas fa-exclamation-triangle"></i> Trading carries high risk. The EA is a technical tool, not a money machine.',
           "btn-get": "Get It Now",
           "btn-see-filter": "View 9 Filters",
@@ -1509,12 +1554,14 @@
           "stat-news": "Latest Version",
           "new-label": "Changelog",
           "new-title": "What's New in",
-          "wn1-title": "EMA Pair Selector",
-          "wn1-desc": "The basket grid EMA pair is now selectable from input: 9/20, 20/50, 50/100, or 50/200 (default 50/100). Adapt to market character without changing code.",
-          "wn2-title": "Panel Mode Label",
-          "wn2-desc": "The panel Mode line now shows the timeframe + selected EMA pair (e.g. \"M15 EMA 50/100\"). Panel title updated to EAGLE V8.7 META.",
-          "wn3-title": "News Feed Update",
-          "wn3-desc": "Economic calendar now served via nfs.faireconomy.media (ForexFactory feed) for a more stable and faster connection.",
+          "wn1-title": "Grid SND Entry (M15 Supply &amp; Demand)",
+          "wn1-desc": "The first basket entry now waits for a pullback into an M15 Supply &amp; Demand zone (fractal swings). The EA waits for price to touch the zone, re-checks the EMA bias, then enters. Zones &amp; entries are drawn on the chart. Can be disabled via GridSNDEnable.",
+          "wn2-title": "Grid Trailing SL + One-Shot SL",
+          "wn2-desc": "USD-based trailing SL from the first entry, followed by all levels: activates at ≥ $10 profit, initial SL locked at +$5, then rises $1 for every $1 of added profit. Works alongside One-Shot SL (trigger $7 → lock $5).",
+          "wn3-title": "Forex &amp; BTC Support",
+          "wn3-desc": "Symbol validation now covers XAUUSD, BTC, and major forex pairs: EURUSD, USDJPY, GBPUSD, USDCHF, AUDUSD, USDCAD, NZDUSD. Symbols outside the list are rejected with an alert.",
+          "wn4-title": "Grid Cooldown + Manual Step",
+          "wn4-desc": "Grid level distance is measured from the first entry and set manually via GridStepPrice (default $3). Optional cooldown (GridEntryCooldownMinutes) prevents a new entry right after a basket closes.",
           "sec-label-filter": "Protection System",
           "sec-title-filter": "9 Layer Filter Entry",
           "sec-desc-filter": "Every entry passes through 9 sequential filters. All must pass before an order is sent.",
@@ -1537,7 +1584,7 @@
           "f8-tag": "Relevant High Impact",
           "f9-title": "Market Hours + Session Filter",
           "f9-desc": 'Market hour protection: <strong style="color:#fb923c">blocks entries</strong> before close, <strong style="color:#fb923c">force closes</strong> near close, <strong style="color:#fb923c">waits for stabilization</strong> after open. Asian (00–08), London (08–13), NY (13–24).',
-          "tier-label": "Key Feature V8.7",
+          "tier-label": "Key Feature V8.9",
           "tier-desc": 'Lot size, SL, TP, Trailing, BE, and MaxProfit/Day auto-adjust based on account balance. Enable with <code style="color:var(--gold)">UseAutoRiskTier = true</code>.',
           "th-balance": "Balance",
           "th-trail": "Trail Start",
@@ -1586,17 +1633,19 @@
           "grid-p3": "300 points",
           "grid-p4": "false (optional)",
           "h1g-label": "New Mode · EMA Grid + Stoch",
-          "h1g-desc": 'Separate strategy mode with <code style="color:var(--gold)">UseH1EMAGridMode = true</code>. The EA stops running the M1 strategy and focuses fully on the EMA basket grid (9/20, 20/50, 50/100, 50/200) + Stochastic filter.',
+          "h1g-desc": 'Separate strategy mode with <code style="color:var(--gold)">UseH1EMAGridMode = true</code>. The EA stops running the M1 strategy and focuses fully on the EMA basket grid (9/20, 20/50, 50/100, 50/200) + M15 SND entry + Stochastic filter + Grid Trailing SL.',
           "h1g-li1": "Selectable EMA pair: 9/20, 20/50, 50/100, 50/200 (default 50/100) on chosen timeframe (M1 – D1)",
           "h1g-li2": "True Cross: entry only on a real EMA crossover",
           "h1g-li3": "False Cross: entry when fast EMA is above/below slow EMA",
-          "h1g-li4": "Fixed lot 0.01 – 1.00, auto grid step ($1 per 0.01 lot)",
+          "h1g-li4": "Fixed lot 0.01 – 1.00, manual grid level distance via GridStepPrice (default $3)",
           "h1g-li5": "One-way grid from first entry, 5 levels by default (adjustable)",
           "h1g-li6": "Stochastic Filter: block SELL when K < 10, BUY when K > 90 (TF M5–H1)",
           "h1g-li7": "Stochastic Cross: close old basket & open new basket (cross 7/90)",
           "h1g-li8": "One-Shot SL: lock all levels' SL at +$5 when first entry is +$7",
           "h1g-li9": "Basket TP $30 / Loss $130 default (can be disabled)",
           "h1g-li10": "Smart Daily Target + inter-basket cooldown + daily lock",
+          "h1g-li11": "Grid SND Entry: first entry via pullback into an M15 Supply &amp; Demand zone",
+          "h1g-li12": "Grid Trailing SL: starts at $10 profit, locks $5, $1 step (all levels follow)",
           "h1g-param-title": "EMA Grid Parameters",
           "h1g-p1": "true (separate from M1 mode)",
           "h1g-p2b": "9/20 · 20/50 · 50/100 · 50/200",
@@ -1610,6 +1659,9 @@
           "h1g-p9": "Trigger $7 → Lock $5",
           "h1g-p10": "K<10 / K>90 · cross 7/90 · TF M5–H1",
           "h1g-p11": "0 = off (optional)",
+          "h1g-p12": "true (entry via M15 SND zone)",
+          "h1g-p13": "Start $10 → Lock $5 · Step $1",
+          "h1g-p14": "$3 (manual)",
           "stoch-label": "Grid Filter · Stochastic",
           "stoch-desc": "Two layers of Stochastic protection for EMA Basket Grid mode: block filter prevents entries against extremes, cross entry catches reversals in saturated zones.",
           "st1-title": "Block Filter",
@@ -1618,6 +1670,14 @@
           "st2-desc": "StochCrossEntry opens a new entry when K crosses D: cross below 7 = BUY, cross above 90 = SELL. The old basket closes automatically and a new basket opens.",
           "st3-title": "Flexible Parameters",
           "st3-desc": "Stochastic K/D 5/3/3 with selectable timeframe: M5, M15, M30, or H1 (default). Block and cross levels are all adjustable.",
+          "snd-label": "Grid Entry · Supply &amp; Demand",
+          "snd-desc": "The first basket entry no longer enters right on the EMA signal, but waits for a pullback into an M15 Supply &amp; Demand zone for a better entry price.",
+          "snd1-title": "Zone detection",
+          "snd1-desc": "Fractal swings (5 bars left/right) from the last 96 M15 bars become Supply &amp; Demand zones, with a 100-point buffer.",
+          "snd2-title": "Pullback entry",
+          "snd2-desc": "The EA waits for price to reach the zone (max 96 M15 bars), skips the signal if the zone is farther than 3× M15 ATR, and re-checks the EMA bias when price touches the zone.",
+          "snd3-title": "Chart visuals",
+          "snd3-desc": "M15 supply/demand zones are drawn directly on the chart and executed entries are marked with arrows. Both can be turned off.",
           "news-label": "News Protection",
           "news-title1": "High Impact News",
           "news-title2": "Protection",
@@ -1669,7 +1729,7 @@
           "spec-gridlot": "Grid Lot",
           "spec-gridlot-val": "Dropdown 0.01 – 1.00",
           "spec-gridstep": "Grid Step",
-          "spec-gridstep-val": "Auto ($1 per 0.01 lot)",
+          "spec-gridstep-val": "Manual (GridStepPrice, default $3)",
           "spec-gridlevels": "Grid Max Level",
           "spec-gridlevels-val": "5 default (adjustable)",
           "spec-gridbt": "Basket TP / Loss",
@@ -1678,6 +1738,12 @@
           "spec-gridsltp-val": "SL $11 / TP $10 from first entry",
           "spec-oneshot": "One-Shot Grid SL",
           "spec-oneshot-val": "Trigger $7 → Lock $5",
+          "spec-gridtrail": "Grid Trailing SL",
+          "spec-gridtrail-val": "Start $10 → Lock $5 · Step $1",
+          "spec-snd": "SND Entry (M15)",
+          "spec-snd-val": "Yes (Supply &amp; Demand pullback, optional)",
+          "spec-gridcd": "Grid Cooldown",
+          "spec-gridcd-val": "Optional (GridEntryCooldownMinutes, default off)",
           "spec-stoch": "Stochastic Grid",
           "spec-stoch-val": "Filter + Cross Entry (TF M5–H1)",
           "spec-losscooldown": "Loss Cooldown",
@@ -1712,25 +1778,25 @@
           "price-title1": "Plans",
           "price-title2": "Options",
           "pk1-name": "STANDARD",
-          "pk1-dur": "1 Month License",
-          "pk1-f1": "License for 1 MT5 account · valid 1 month",
+          "pk1-dur": "14-Day License",
+          "pk1-f1": "License for 1 MT5 account · valid 14 days",
           "pk1-f2": "Multi-symbol support + 9 layer filters + Auto Risk Tier",
-          "pk1-f3": "EMA Basket Grid + Stochastic Filter/Cross + True/False Cross",
+          "pk1-f3": "EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL",
           "pk1-f4": "Real-time panel + recommended set files",
           "pk1-f5": "Setup & installation guide + WhatsApp support",
           "pk-popular": "BEST SELLER",
           "pk2-name": "PREMIUM",
-          "pk2-dur": "4 Month License",
-          "pk2-f1": "License for 2 MT5 accounts · valid 3 months",
+          "pk2-dur": "1-Month License",
+          "pk2-f1": "License for 1 MT5 account · valid 1 month",
           "pk2-f2": "Multi-symbol support + 9 layer filters + Auto Risk Tier",
-          "pk2-f3": "EMA Basket Grid + Stochastic Filter/Cross + True/False Cross",
+          "pk2-f3": "EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL",
           "pk2-f4": "Real-time panel + set files + installation guide",
           "pk2-f5": "Free minor version updates + priority support",
           "pk3-name": "PROFESSIONAL",
           "pk3-dur": "Lifetime License",
           "pk3-f1": "License for 3 MT5 accounts · no expiration",
           "pk3-f2": "Multi-symbol support + 9 layer filters + Auto Risk Tier",
-          "pk3-f3": "EMA Basket Grid + Stochastic Filter/Cross + True/False Cross",
+          "pk3-f3": "EMA Basket Grid + SND Entry + Stochastic + Grid Trailing SL",
           "pk3-f4": "Real-time panel + set files + installation guide",
            "pk3-f5": "Free minor version updates + priority support",
            "pk-unlimited-badge": "UNLIMITED ACCESS",
@@ -1741,13 +1807,6 @@
            "pk4-f3": "No account-ID registration or activation required",
            "pk4-f4": "All multi-symbol EA features + set files + installation guide",
            "pk4-f5": "Priority WhatsApp support + free minor updates",
-           "pk5-name": "UNLIMITED ID",
-           "pk5-dur": "1 Month License · Unlimited IDs",
-           "pk5-f1": "1-month license for unlimited MT5 account IDs",
-           "pk5-f2": "Use the EA across all of your MT5 account IDs for 1 month",
-           "pk5-f3": "No account-ID registration or activation required",
-           "pk5-f4": "All multi-symbol EA features + set files + installation guide",
-           "pk5-f5": "WhatsApp support + minor updates during the active period",
            "btn-order": "Order via WhatsApp",
           "nr-title": "⚠ NO REFUND POLICY",
           "nr-desc": "Purchase is <strong>final and non-refundable</strong>. As this is a digital software product (EA/.ex5 file) delivered immediately after payment, we <strong>do not accept refunds</strong> under any circumstances. Please make sure you read the full product description and understand how the EA works before purchasing.",
@@ -1756,7 +1815,7 @@
           "disclaimer-title": "RISK WARNING:",
           "footer-about": "About", "footer-privacy": "Privacy", "footer-terms": "Terms", "footer-risk": "Risk Disclosure",
           popup_about_title: "About",
-          popup_about_body: "EAGLETRADEAVL V8.7 provides a multi-symbol trading EA for Gold, BTC, and major forex pairs with 9 layered filters, 8-tier Auto Risk Tier, EMA Basket Grid + Stochastic Filter, Manual GMT Fallback, and Debug Log for maximum protection and transparency.",
+          popup_about_body: "EAGLETRADEAVL V8.9 provides a multi-symbol trading EA for Gold, BTC, and major forex pairs with 9 layered filters, 8-tier Auto Risk Tier, EMA Basket Grid + SND Entry M15 + Stochastic Filter + Grid Trailing SL, Manual GMT Fallback, and Debug Log for maximum protection and transparency.",
           popup_privacy_title: "Privacy Policy",
           popup_privacy_body: "We do not store personal user data without consent. All transactions are secure and encrypted.",
           popup_terms_title: "Terms & Conditions",
